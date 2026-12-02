@@ -88,25 +88,9 @@
         "trust": "academic"
     },
     {
-        "title": "Indology Virtual Archive",
-        "url": "https://indology.info/virtual-e-text-archive-of-indic-texts/",
-        "description": "Curated directory of Indic e-text collections.",
-        "category": "Philosophy & Indic Text Archives",
-        "type": "portal",
-        "trust": "academic"
-    },
-    {
         "title": "DharmicData Repository",
         "url": "https://github.com/bhavykhatri/DharmicData",
         "description": "Collection of datasets related to Dharmic scriptures.",
-        "category": "Datasets & Computational Sanskrit",
-        "type": "dataset",
-        "trust": "community"
-    },
-    {
-        "title": "Vedanta Datasets",
-        "url": "https://github.com/atmabodha/Vedanta_Datasets",
-        "description": "Datasets focused on Vedanta and Yoga texts.",
         "category": "Datasets & Computational Sanskrit",
         "type": "dataset",
         "trust": "community"
@@ -192,14 +176,6 @@
         "trust": "community"
     },
     {
-        "title": "Vedanta Society of New York",
-        "url": "https://www.youtube.com/channel/UCZOKv_xnTzyLD9RJmbBUV9Q",
-        "description": "Video content related to Hindu philosophy and teachings.",
-        "category": "Modern Platforms & Communities",
-        "type": "media",
-        "trust": "community"
-    },
-    {
         "title": "Muktabodha Digital Library",
         "url": "https://muktabodha.org/",
         "description": "Digital collection of rare Sanskrit manuscripts with emphasis on Tantra and Shaiva traditions.",
@@ -224,14 +200,6 @@
         "trust": "traditional"
     },
     {
-        "title": "Global Grey Ebooks (Hinduism)",
-        "url": "https://www.globalgreyebooks.com/category/ebooks/hinduism-page-1.html",
-        "description": "Collection of public domain English translations of Hindu texts.",
-        "category": "Philosophy & Indic Text Archives",
-        "type": "text",
-        "trust": "community"
-    },
-    {
         "title": "Ved Puran Archive",
         "url": "https://vedpuran.net/download-all-ved-and-puran-pdf-hindi-free/",
         "description": "Hindi PDFs of Vedas and Puranas.",
@@ -241,7 +209,7 @@
     },
     {
         "title": "SHDVEF Scriptural Library",
-        "url": "https://www.shdvef.com/religious-scriptures",
+        "url": "https://www.shdvef.com/digital-library/",
         "description": "Digital library of various Hindu religious scriptures.",
         "category": "Philosophy & Indic Text Archives",
         "type": "portal",
@@ -259,30 +227,6 @@
         "title": "BBT Media Art Gallery",
         "url": "https://images.bbtmedia.com/images",
         "description": "Official repository for devotional paintings and art work, featuring spiritual imagery and illustrations from Vedic scriptures.",
-        "category": "Modern Platforms & Communities",
-        "type": "media",
-        "trust": "community"
-    },
-    {
-        "title": "Greatest Verses Of The Vedas",
-        "url": "https://music.youtube.com/playlist?list=OLAK5uy_nPYIS40Ug2SCMUvc6Rl1j1ramwIO6ZzHU",
-        "description": "Audio compilation of significant verses from the Vedas.",
-        "category": "Audio & Oral Traditions",
-        "type": "audio",
-        "trust": "community"
-    },
-    {
-        "title": "The Ghanapati",
-        "url": "https://music.youtube.com/channel/UCUG8RJl-WxjAxVMlNq-29ww",
-        "description": "YouTube Music channel featuring high-quality Vedic recitations and chants.",
-        "category": "Audio & Oral Traditions",
-        "type": "audio",
-        "trust": "traditional"
-    },
-    {
-        "title": "The Sanskrit Channel",
-        "url": "https://www.youtube.com/@TheSanskritChannel",
-        "description": "Educational YouTube channel dedicated to Sanskrit language, literature, and Vedic wisdom.",
         "category": "Modern Platforms & Communities",
         "type": "media",
         "trust": "community"
@@ -333,14 +277,6 @@
         "description": "Collection of Advaita Vedanta texts including works of Shankaracharya and other Vedantic scholars.",
         "category": "Philosophy & Indic Text Archives",
         "type": "text",
-        "trust": "community"
-    },
-    {
-        "title": "Hindu Online Scriptural Library",
-        "url": "https://hinduonline.co/DigitalLibrary.html",
-        "description": "Digital library providing categorized access to Vedas, Vedangas, Upanishads, and philosophical texts.",
-        "category": "Vedas & Upanishads",
-        "type": "portal",
         "trust": "community"
     },
     {
